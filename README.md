@@ -1,5 +1,5 @@
 # CS16Client [![Build Status](https://github.com/FWGS/cs16-client/actions/workflows/build.yml/badge.svg)](https://github.com/FWGS/cs16-client/actions) <img align="right" width="128" height="128" src="https://github.com/FWGS/cs16-client/raw/main/android/app/src/main/ic_launcher-playstore.png" alt="CS16Client" />
-Reverse-engineered Counter Strike 1.6 client, designed for mobile platforms and other officially non-supported platforms.
+Reverse-engineered Counter Strike 1.6 client 1.6, designed for mobile platforms and other officially non-supported platforms.
 
 ## Donate
 
