@@ -1,6 +1,3 @@
-[submodule "3rdparty/yapb"]
-	path = 3rdparty/yapb
-	url = https://github.com/yapb/yapb
 [submodule "3rdparty/miniutl"]
 	path = 3rdparty/miniutl
 	url = https://github.com/FWGS/MiniUTL
