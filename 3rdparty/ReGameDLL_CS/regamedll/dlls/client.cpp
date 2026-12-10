@@ -2584,7 +2584,7 @@ BOOL HandleBuyAliasCommands(CBasePlayer *pPlayer, const char *pszCommand)
 		else if (FStrEq(pszCommand, "shield"))
 		{
 			bRetVal = TRUE;
-			if (pPlayer->m_iTeam == CT)
+			if (true)
 			{
 				BuyItem(pPlayer, MENU_SLOT_ITEM_SHIELD);
 			}
