@@ -595,6 +595,7 @@ void CClientPistolsTMenu::_Init()
 	AddWeapon( BuyMenuWeaponInfo{ "DesertEagle", "deserteagle", "deagle", "DesertEagle" });
 	AddWeapon( BuyMenuWeaponInfo{ "Elites", "elites", "elites", "Elites" });
 
+	AddWeapon( BuyMenuWeaponInfo{ "FiveSeven", "fiveseven", "fiveseven", "FiveSeven" });
 }
 void CClientPistolsCTMenu::_Init()
 {
@@ -606,6 +607,7 @@ void CClientPistolsCTMenu::_Init()
 	AddWeapon( BuyMenuWeaponInfo{ "P228", "p228", "p228", "P228" });
 	AddWeapon( BuyMenuWeaponInfo{ "DesertEagle", "deserteagle", "deagle", "DesertEagle" });
 	AddWeapon( BuyMenuWeaponInfo{ "FiveSeven", "fiveseven", "fiveseven", "FiveSeven" });
+	AddWeapon( BuyMenuWeaponInfo{ "Elites", "elites", "elites", "Elites" });
 }
 void CClientShotgunsMenu::_Init()
 {
@@ -625,6 +627,7 @@ void CClientSubMachineGunsTMenu::_Init()
 	AddWeapon( BuyMenuWeaponInfo{ "MP5", "mp5", "mp5", "MP5" });
 	AddWeapon( BuyMenuWeaponInfo{ "UMP45", "ump45", "ump45", "UMP45" });
 	AddWeapon( BuyMenuWeaponInfo{ "P90", "p90", "p90", "P90" });
+	AddWeapon( BuyMenuWeaponInfo{ "Tmp", "tmp", "tmp", "TMP" });
 }
 void CClientSubMachineGunsCTMenu::_Init()
 {
@@ -635,6 +638,7 @@ void CClientSubMachineGunsCTMenu::_Init()
 	AddWeapon( BuyMenuWeaponInfo{ "MP5", "mp5", "mp5", "MP5" });
 	AddWeapon( BuyMenuWeaponInfo{ "UMP45", "ump45", "ump45", "UMP45" });
 	AddWeapon( BuyMenuWeaponInfo{ "P90", "p90", "p90", "P90" });
+	AddWeapon( BuyMenuWeaponInfo{ "MAC10", "mac10", "mac10", "Mac10" });
 }
 void CClientRiflesTMenu::_Init()
 {
@@ -648,6 +652,10 @@ void CClientRiflesTMenu::_Init()
 	AddWeapon( BuyMenuWeaponInfo{ "AWP_TER", "awp", "awp", "AWP" });
 	AddWeapon( BuyMenuWeaponInfo{ "G3SG1", "g3sg1", "g3sg1", "G3SG1" });
 
+	AddWeapon( BuyMenuWeaponInfo{ "Famas", "famas", "famas", "Famas" });
+	AddWeapon( BuyMenuWeaponInfo{ "M4A1", "m4a1", "m4a1", "M4A1" });
+	AddWeapon( BuyMenuWeaponInfo{ "Aug", "aug", "aug", "Aug" });
+	AddWeapon( BuyMenuWeaponInfo{ "SG550", "sg550", "sg550", "SG550" });
 }
 void CClientRiflesCTMenu::_Init()
 {
@@ -661,6 +669,10 @@ void CClientRiflesCTMenu::_Init()
 	AddWeapon( BuyMenuWeaponInfo{ "SG550", "sg550", "sg550", "SG550" });
 	AddWeapon( BuyMenuWeaponInfo{ "AWP_CT", "awp", "awp", "AWP" });
 
+	AddWeapon( BuyMenuWeaponInfo{ "Galil", "galil", "galil", "Galil" });
+	AddWeapon( BuyMenuWeaponInfo{ "AK47", "ak47", "ak47", "AK47" });
+	AddWeapon( BuyMenuWeaponInfo{ "SG552", "sg552", "sg552", "SG552" });
+	AddWeapon( BuyMenuWeaponInfo{ "G3SG1", "g3sg1", "g3sg1", "G3SG1" });
 }
 void CClientMachineGunsMenu::_Init()
 {
@@ -680,6 +692,7 @@ void CClientItemTMenu::_Init()
 	AddWeapon( BuyMenuWeaponInfo{ "HE_Grenade", "hegrenade", "hegren", "HEGrenade" });
 	AddWeapon( BuyMenuWeaponInfo{ "Smoke_Grenade", "smokegrenade", "sgren", "SmokeGrenade" });
 	AddWeapon( BuyMenuWeaponInfo{ "NightVision_Button_TER", "nightvision", "nvgs", "Nightvision" });
+	AddWeapon( BuyMenuWeaponInfo{ "Shield", "shield", "shield", "Shield" });
 }
 void CClientItemCTMenu::_Init()
 {
